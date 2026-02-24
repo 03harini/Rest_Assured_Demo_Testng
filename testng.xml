@@ -1,0 +1,8 @@
+
+<suite name="RestAssured Suite">
+  <test name="API Tests">
+    <classes>
+      <class name="training.demo.SimpleRestDemoBestTest"/>
+    </classes>
+  </test>
+</suite>
